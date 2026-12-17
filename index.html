@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Xu Yuanchu · 许元初 — RF Engineer</title>
+<title>Xu Yuanchu · 许元初 — RF Engineer（蓝银版）</title>
 <meta name="description" content="Xu Yuanchu (许元初) — RF Engineer at TP-Link Systems, M.Eng. Tongji University. Fractal antennas, computational electromagnetics, RF circuit design.">
 <style>
 :root{
-  --navy-950:#050F1F;
-  --navy-900:#071A33;
-  --navy-800:#0A2540;
-  --navy-700:#123A63;
-  --navy-600:#1C4E80;
-  --gold:#B3A369;
-  --gold-bright:#D9C589;
-  --gold-deep:#8C7D4A;
-  --paper:#F7F4EC;
+  --navy-950:#041020;
+  --navy-900:#07203D;
+  --navy-800:#0B3059;
+  --navy-700:#155091;
+  --navy-600:#2069B8;
+  --gold:#8C97A8;
+  --gold-bright:#E1E7EF;
+  --gold-deep:#5F6B7E;
+  --paper:#F4F6F9;
   --surface:#FFFFFF;
-  --overlay:#FDFBF6;
-  --ink:#1B2A41;
-  --muted:#5B6B82;
-  --line:#E3DCCB;
+  --overlay:#FBFCFE;
+  --ink:#14213A;
+  --muted:#56677F;
+  --line:#DCE2EA;
   --line-cool:#D8E0EA;
   --serif:Georgia,'Times New Roman','Songti SC','SimSun',serif;
   --sans:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','PingFang SC','Microsoft YaHei',sans-serif;
@@ -34,8 +34,8 @@ body{
   font-family:var(--sans);color:var(--ink);background:var(--paper);
   line-height:1.65;font-size:16px;
   background-image:
-    radial-gradient(1200px 500px at 85% -100px, rgba(179,163,105,.10), transparent 60%),
-    radial-gradient(900px 420px at -10% 30%, rgba(18,58,99,.05), transparent 60%);
+    radial-gradient(1200px 500px at 85% -100px, rgba(140,151,168,.10), transparent 60%),
+    radial-gradient(900px 420px at -10% 30%, rgba(21,80,145,.05), transparent 60%);
 }
 ::selection{background:var(--gold);color:var(--navy-900)}
 ::-webkit-scrollbar{width:12px;height:12px}
@@ -53,7 +53,7 @@ button{font-family:inherit;cursor:pointer}
   background:linear-gradient(90deg,var(--navy-950),var(--navy-800) 55%,var(--navy-700));
   border-bottom:3px solid var(--gold);
   display:flex;align-items:center;gap:20px;padding:0 clamp(16px,4vw,44px);
-  box-shadow:0 6px 24px rgba(5,15,31,.35);
+  box-shadow:0 6px 24px rgba(4,16,32,.35);
 }
 .brand{display:flex;align-items:center;gap:12px;color:#fff;flex-shrink:0}
 .brand:hover{color:var(--gold-bright)}
@@ -85,7 +85,7 @@ button{font-family:inherit;cursor:pointer}
   display:inline-flex;align-items:center;gap:6px;letter-spacing:.3px;
   transition:transform .15s,box-shadow .15s;
 }
-.dl-btn:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(179,163,105,.45);color:var(--navy-950)}
+.dl-btn:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(140,151,168,.45);color:var(--navy-950)}
 .menu-btn{display:none;background:none;border:none;color:#fff;padding:6px}
 .menu-btn svg{width:26px;height:26px;display:block}
 
@@ -95,11 +95,11 @@ button{font-family:inherit;cursor:pointer}
   background:var(--navy-900);color:#fff;overflow:hidden;
   display:flex;align-items:center;
 }
-#fractal{position:absolute;inset:0;width:100%;height:100%;display:block}
+#fractal{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
 .hero-scrim{
   position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(7,26,51,.97) 0%,rgba(7,26,51,.88) 34%,rgba(7,26,51,.45) 62%,rgba(7,26,51,.18) 100%),
-             linear-gradient(0deg,rgba(5,15,31,.75),transparent 40%);
+  background:linear-gradient(90deg,rgba(7,32,61,.97) 0%,rgba(7,32,61,.88) 34%,rgba(7,32,61,.45) 62%,rgba(7,32,61,.18) 100%),
+             linear-gradient(0deg,rgba(4,16,32,.75),transparent 40%);
 }
 .hero-inner{position:relative;z-index:2;width:min(1180px,100%);margin:0 auto;padding:52px clamp(16px,4vw,44px) 46px}
 .crumb{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#8FA3BF;margin-bottom:22px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -134,7 +134,7 @@ section{padding:54px 0 10px}
 }
 .photo-frame img{
   position:relative;z-index:1;width:100%;height:auto;aspect-ratio:521/547;object-fit:cover;
-  box-shadow:0 18px 44px rgba(7,26,51,.28);
+  box-shadow:0 18px 44px rgba(7,32,61,.28);
 }
 .photo-cap{font-size:12px;color:var(--muted);margin-top:24px;text-align:center;letter-spacing:.4px}
 .quick-card{
@@ -144,7 +144,7 @@ section{padding:54px 0 10px}
 .quick-card h3{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold-bright);margin-bottom:10px}
 .quick-card .row{display:flex;gap:10px;align-items:flex-start;padding:5px 0}
 .quick-card .row svg{width:15px;height:15px;flex-shrink:0;margin-top:4px;fill:var(--gold)}
-.quick-card a{color:#EADFC2}
+.quick-card a{color:#E4E9F0}
 .quick-card a:hover{color:var(--gold-bright);text-decoration:underline}
 .field{padding:15px 0;border-bottom:1px solid var(--line)}
 .field:first-child{padding-top:2px}
@@ -155,8 +155,8 @@ section{padding:54px 0 10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .chip{
   font-size:13px;font-weight:600;padding:5px 13px;
-  background:rgba(179,163,105,.14);
-  border:1px solid rgba(140,125,74,.4);color:var(--navy-700);
+  background:rgba(140,151,168,.14);
+  border:1px solid rgba(95,107,126,.4);color:var(--navy-700);
 }
 .bio p{margin-bottom:14px;font-size:16px;color:#2A3B54}
 .bio p:last-child{margin-bottom:0}
@@ -168,14 +168,14 @@ section{padding:54px 0 10px}
 .t-item{position:relative;margin-bottom:26px}
 .t-item::before{
   content:'';position:absolute;left:-29px;top:8px;width:12px;height:12px;border-radius:50%;
-  background:var(--paper);border:3px solid var(--gold);box-shadow:0 0 0 3px rgba(179,163,105,.2);
+  background:var(--paper);border:3px solid var(--gold);box-shadow:0 0 0 3px rgba(140,151,168,.2);
 }
 .t-card{
   background:var(--surface);border:1px solid var(--line);border-radius:12px;
-  padding:22px 26px;box-shadow:0 3px 14px rgba(27,42,65,.06);
+  padding:22px 26px;box-shadow:0 3px 14px rgba(20,33,58,.06);
   transition:transform .2s,box-shadow .2s;
 }
-.t-card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(27,42,65,.12)}
+.t-card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(20,33,58,.12)}
 .t-top{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
 .t-seal{width:56px;height:56px;flex-shrink:0;opacity:.92}
 .t-title{flex:1;min-width:220px}
@@ -183,17 +183,17 @@ section{padding:54px 0 10px}
 .t-title .org{font-size:14.5px;color:var(--muted);margin-top:2px}
 .t-date{
   font-size:12.5px;font-weight:700;letter-spacing:.6px;color:var(--navy-700);
-  background:rgba(179,163,105,.16);border:1px solid rgba(179,163,105,.45);
+  background:rgba(140,151,168,.16);border:1px solid rgba(140,151,168,.45);
   padding:4px 12px;border-radius:16px;white-space:nowrap;
 }
-.t-date.now{background:rgba(179,163,105,.28);border-color:var(--gold-deep);color:var(--gold-deep)}
+.t-date.now{background:rgba(140,151,168,.28);border-color:var(--gold-deep);color:var(--gold-deep)}
 .t-body{margin-top:14px;font-size:14.5px;color:#33455F}
 .t-body ul{list-style:none;margin-top:8px}
 .t-body li{padding:4px 0 4px 20px;position:relative}
 .t-body li::before{content:'▸';position:absolute;left:2px;color:var(--gold-deep)}
 .t-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.mini-tag{font-size:12px;font-weight:600;padding:3px 10px;background:rgba(18,58,99,.08);color:var(--navy-600);border:1px solid rgba(18,58,99,.25)}
-.mini-tag.g{background:rgba(179,163,105,.16);color:var(--gold-deep);border-color:rgba(140,125,74,.45)}
+.mini-tag{font-size:12px;font-weight:600;padding:3px 10px;background:rgba(21,80,145,.08);color:var(--navy-600);border:1px solid rgba(21,80,145,.25)}
+.mini-tag.g{background:rgba(140,151,168,.16);color:var(--gold-deep);border-color:rgba(95,107,126,.45)}
 .mini-tag.a{background:transparent;color:var(--gold-deep);border:1px dashed var(--gold)}
 
 /* research cards */
@@ -203,7 +203,7 @@ section{padding:54px 0 10px}
   position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;
 }
 .res-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--rc,var(--gold))}
-.res-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(27,42,65,.12)}
+.res-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(20,33,58,.12)}
 .res-ico{
   width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;
   background:color-mix(in srgb,var(--rc,var(--gold)) 12%,white);margin-bottom:12px;
@@ -216,7 +216,7 @@ section{padding:54px 0 10px}
 .pub-toolbar{
   background:var(--navy-800);border-radius:12px;padding:16px 18px;margin-bottom:20px;
   display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-top:3px solid var(--gold);
-  box-shadow:0 8px 24px rgba(7,26,51,.18);
+  box-shadow:0 8px 24px rgba(7,32,61,.18);
 }
 .pub-search{position:relative;flex:1;min-width:200px}
 .pub-search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;fill:#8FA3BF}
@@ -226,7 +226,7 @@ section{padding:54px 0 10px}
   transition:border-color .15s,box-shadow .15s;
 }
 .pub-search input::placeholder{color:#7286A0}
-.pub-search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(179,163,105,.25)}
+.pub-search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(140,151,168,.25)}
 .f-chips{display:flex;gap:6px;flex-wrap:wrap}
 .f-chip{
   background:transparent;border:1.5px solid var(--navy-600);color:#C9D4E4;
@@ -244,24 +244,24 @@ section{padding:54px 0 10px}
   display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;
   padding:18px 20px;margin-bottom:12px;transition:transform .18s,box-shadow .18s,border-color .18s;
 }
-.pub:hover{transform:translateX(4px);box-shadow:0 8px 22px rgba(27,42,65,.1);border-color:var(--gold)}
+.pub:hover{transform:translateX(4px);box-shadow:0 8px 22px rgba(20,33,58,.1);border-color:var(--gold)}
 .pub-num{
   font-family:var(--serif);font-size:15px;color:var(--gold-deep);font-weight:700;
   flex-shrink:0;width:38px;height:38px;border:1.5px solid var(--gold);border-radius:50%;
-  display:flex;align-items:center;justify-content:center;background:rgba(179,163,105,.08);
+  display:flex;align-items:center;justify-content:center;background:rgba(140,151,168,.08);
 }
 .pub-main{flex:1;min-width:0}
 .pub-authors{font-size:13.5px;color:var(--muted)}
-.pub-authors .me{color:var(--navy-800);font-weight:700;background:linear-gradient(transparent 62%,rgba(179,163,105,.45) 62%)}
+.pub-authors .me{color:var(--navy-800);font-weight:700;background:linear-gradient(transparent 62%,rgba(140,151,168,.45) 62%)}
 .pub-title{font-size:16px;font-weight:600;color:var(--navy-800);margin:3px 0 6px;line-height:1.45}
 .pub-title a{color:inherit}
 .pub-title a:hover{color:var(--gold-deep)}
 .pub-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted)}
 .venue{
   font-weight:700;font-size:11.5px;letter-spacing:.6px;padding:2.5px 10px;
-  background:rgba(18,58,99,.08);color:var(--navy-600);border:1px solid rgba(18,58,99,.28);
+  background:rgba(21,80,145,.08);color:var(--navy-600);border:1px solid rgba(21,80,145,.28);
 }
-.venue.v-gold{background:rgba(179,163,105,.15);color:var(--gold-deep);border-color:rgba(179,163,105,.5)}
+.venue.v-gold{background:rgba(140,151,168,.15);color:var(--gold-deep);border-color:rgba(140,151,168,.5)}
 .first-badge{font-size:11px;font-weight:700;letter-spacing:.5px;color:var(--gold-deep);border:1px dashed var(--gold);padding:2px 9px;border-radius:11px}
 .pub-actions{display:flex;gap:8px;margin-top:10px}
 .pub-btn{
@@ -269,7 +269,7 @@ section{padding:54px 0 10px}
   background:var(--overlay);color:var(--navy-700);display:inline-flex;align-items:center;gap:5px;
   transition:all .15s;
 }
-.pub-btn:hover{border-color:var(--gold);background:rgba(179,163,105,.12);color:var(--navy-800)}
+.pub-btn:hover{border-color:var(--gold);background:rgba(140,151,168,.12);color:var(--navy-800)}
 .pub-btn svg{width:12px;height:12px;fill:currentColor}
 .pub-empty{
   text-align:center;padding:44px 20px;color:var(--muted);background:var(--surface);
@@ -283,12 +283,12 @@ section{padding:54px 0 10px}
   background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;
   border-left:4px solid var(--pc,var(--gold));transition:transform .18s,box-shadow .18s;
 }
-.pat:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(27,42,65,.1)}
+.pat:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(20,33,58,.1)}
 .pat-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
 .pat-no{font-family:var(--mono);font-size:13.5px;font-weight:700;color:var(--navy-700);letter-spacing:.4px}
 .pat-status{font-size:11.5px;font-weight:700;letter-spacing:.5px;padding:3px 11px;border-radius:12px}
-.pat-status.granted{background:rgba(179,163,105,.18);color:var(--gold-deep);border:1px solid rgba(140,125,74,.5)}
-.pat-status.utility{background:rgba(18,58,99,.08);color:var(--navy-600);border:1px solid rgba(18,58,99,.3)}
+.pat-status.granted{background:rgba(140,151,168,.18);color:var(--gold-deep);border:1px solid rgba(95,107,126,.5)}
+.pat-status.utility{background:rgba(21,80,145,.08);color:var(--navy-600);border:1px solid rgba(21,80,145,.3)}
 .pat-status.pending{background:transparent;color:var(--gold-deep);border:1px dashed var(--gold)}
 .pat h3{font-size:15.5px;color:var(--navy-800);line-height:1.5}
 .pat .inv{font-size:12.5px;color:var(--muted);margin-top:8px}
@@ -300,10 +300,10 @@ section{padding:54px 0 10px}
   display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;
   transition:transform .18s,box-shadow .18s;
 }
-.hon:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(27,42,65,.1)}
+.hon:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(20,33,58,.1)}
 .hon-ico{
   width:44px;height:44px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;
-  background:rgba(179,163,105,.16);border:1.5px solid var(--gold);
+  background:rgba(140,151,168,.16);border:1.5px solid var(--gold);
 }
 .hon-ico svg{width:21px;height:21px;fill:var(--gold-deep)}
 .hon h3{font-size:15.5px;color:var(--navy-800)}
@@ -320,19 +320,19 @@ footer{
 .foot-grid h4{font-size:11.5px;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold-bright);margin-bottom:12px}
 .foot-grid p,.foot-grid li{font-size:14px;line-height:1.8}
 .foot-grid ul{list-style:none}
-.foot-grid a{color:#EADFC2}
+.foot-grid a{color:#E4E9F0}
 .foot-grid a:hover{color:var(--gold-bright);text-decoration:underline}
 .foot-contact li{display:flex;gap:10px;align-items:flex-start;padding:3px 0}
 .foot-contact svg{width:15px;height:15px;fill:var(--gold);flex-shrink:0;margin-top:6px}
 .foot-bottom{
-  border-top:1px solid rgba(179,163,105,.25);padding:16px 0;display:flex;justify-content:space-between;
+  border-top:1px solid rgba(140,151,168,.25);padding:16px 0;display:flex;justify-content:space-between;
   gap:12px;flex-wrap:wrap;font-size:12px;color:#7286A0;
 }
 .to-top{
   position:fixed;right:22px;bottom:22px;z-index:90;width:44px;height:44px;border-radius:50%;
   background:var(--navy-800);border:1.5px solid var(--gold);color:var(--gold-bright);
   display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;
-  transition:opacity .25s,transform .2s;box-shadow:0 8px 20px rgba(5,15,31,.35);
+  transition:opacity .25s,transform .2s;box-shadow:0 8px 20px rgba(4,16,32,.35);
 }
 .to-top.show{opacity:1;pointer-events:auto}
 .to-top:hover{transform:translateY(-3px);background:var(--navy-700)}
@@ -343,7 +343,7 @@ footer{
   position:fixed;left:50%;bottom:30px;transform:translate(-50%,80px);z-index:200;
   background:var(--navy-900);color:var(--gold-bright);border:1px solid var(--gold);
   padding:11px 22px;border-radius:24px;font-size:13.5px;font-weight:600;
-  box-shadow:0 12px 32px rgba(5,15,31,.4);transition:transform .3s cubic-bezier(.2,.9,.3,1.2),opacity .25s,visibility .25s;
+  box-shadow:0 12px 32px rgba(4,16,32,.4);transition:transform .3s cubic-bezier(.2,.9,.3,1.2),opacity .25s,visibility .25s;
   display:flex;gap:8px;align-items:center;pointer-events:none;opacity:0;visibility:hidden;
 }
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
@@ -362,12 +362,12 @@ footer{
   .nav-links{
     position:fixed;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;
     background:var(--navy-900);border-bottom:3px solid var(--gold);padding:10px 16px 16px;gap:2px;
-    display:none;box-shadow:0 18px 30px rgba(5,15,31,.4);
+    display:none;box-shadow:0 18px 30px rgba(4,16,32,.4);
   }
   .nav-links.open{display:flex}
   .nav-links a{padding:12px 14px;font-size:15px}
   .nav-links a.active::after{display:none}
-  .nav-links a.active{background:rgba(179,163,105,.14);border-radius:8px}
+  .nav-links a.active{background:rgba(140,151,168,.14);border-radius:8px}
   .menu-btn{display:block;margin-left:auto}
   .nav-actions{margin-left:0}
   .res-grid{grid-template-columns:1fr 1fr}
@@ -411,11 +411,11 @@ footer{
 <header class="nav">
   <a class="brand" href="#top" aria-label="Home">
     <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-      <circle cx="20" cy="20" r="18.5" fill="none" stroke="#B3A369" stroke-width="1.6"/>
-      <path d="M25.5 20c0-4.2-3-7.4-6.8-7.4-4.4 0-7.9 3.4-7.9 7.9 0 5 4 8.9 9.2 8.9 2 0 3.9-.6 5.4-1.7" fill="none" stroke="#D9C589" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="14.5" cy="20" r="3.4" fill="none" stroke="#B3A369" stroke-width="1.5"/>
-      <circle cx="26.8" cy="14.6" r="2.1" fill="#D9C589"/>
-      <circle cx="29.5" cy="24.8" r="1.4" fill="#B3A369"/>
+      <circle cx="20" cy="20" r="18.5" fill="none" stroke="#8C97A8" stroke-width="1.6"/>
+      <path d="M25.5 20c0-4.2-3-7.4-6.8-7.4-4.4 0-7.9 3.4-7.9 7.9 0 5 4 8.9 9.2 8.9 2 0 3.9-.6 5.4-1.7" fill="none" stroke="#E1E7EF" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="14.5" cy="20" r="3.4" fill="none" stroke="#8C97A8" stroke-width="1.5"/>
+      <circle cx="26.8" cy="14.6" r="2.1" fill="#E1E7EF"/>
+      <circle cx="29.5" cy="24.8" r="1.4" fill="#8C97A8"/>
     </svg>
     <span>
       <span class="brand-name" data-i18n="brand">Xu Yuanchu</span>
@@ -445,7 +445,9 @@ footer{
 
 <!-- ============ HERO ============ -->
 <div class="hero" id="top">
-  <canvas id="fractal" aria-hidden="true"></canvas>
+  <video id="fractal" autoplay muted loop playsinline preload="auto" poster="assets/fractal-silver-poster.jpg" aria-hidden="true">
+    <source src="assets/fractal-silver.mp4" type="video/mp4">
+  </video>
   <div class="hero-scrim"></div>
   <div class="hero-inner">
     <div class="crumb"><span data-i18n="crumbHome">Home</span><span class="sep">/</span><span data-i18n="crumbPeople">People</span><span class="sep">/</span><b data-i18n="crumbName">Xu Yuanchu</b></div>
@@ -470,40 +472,40 @@ footer{
         <div class="photo-cap" data-i18n="photoCap">Xu Yuanchu · Shanghai</div>
         <div class="quick-card">
           <h3 data-i18n="quickTitle">At a Glance</h3>
-          <div class="row"><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#B3A369" stroke-width="1.4"/></svg><a href="mailto:1584045485@qq.com">1584045485@qq.com</a></div>
-          <div class="row"><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#B3A369" stroke-width="1.4"/></svg><a href="mailto:2132987@tongji.edu.cn">2132987@tongji.edu.cn</a></div>
+          <div class="row"><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#8C97A8" stroke-width="1.4"/></svg><a href="mailto:1584045485@qq.com">1584045485@qq.com</a></div>
+          <div class="row"><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#8C97A8" stroke-width="1.4"/></svg><a href="mailto:2132987@tongji.edu.cn">2132987@tongji.edu.cn</a></div>
           <div class="row"><svg viewBox="0 0 16 16"><path d="M3 2h3l1.5 3.5L5.6 7a11 11 0 0 0 3.4 3.4l1.5-1.9L14 10v3c-6.6.3-11.3-4.4-11-11z"/></svg><a href="tel:+8613459289216">+86 134-5928-9216</a></div>
           <div class="row"><svg viewBox="0 0 16 16"><path d="M8 1a5 5 0 0 1 5 5c0 3.5-5 9-5 9S3 9.5 3 6a5 5 0 0 1 5-5zm0 3.2A1.8 1.8 0 1 0 8 7.8 1.8 1.8 0 0 0 8 4.2z"/></svg><span data-i18n="quickLoc">Nanshan District, Shenzhen, China</span></div>
-          <div class="row"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="#B3A369" stroke-width="1.4"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="#B3A369" stroke-width="1.2"/></svg><a href="https://hsuyuenchu.github.io/" target="_blank" rel="noopener">hsuyuenchu.github.io</a></div>
+          <div class="row"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="#8C97A8" stroke-width="1.4"/><path d="M1.5 8h13M8 1.5c2 2 2 11 0 13M8 1.5c-2 2-2 11 0 13" fill="none" stroke="#8C97A8" stroke-width="1.2"/></svg><a href="https://hsuyuenchu.github.io/" target="_blank" rel="noopener">hsuyuenchu.github.io</a></div>
         </div>
       </div>
       <div class="reveal">
         <div class="field">
-          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M2 4h12v9H2zM5 4V2.5h6V4" fill="none" stroke="#8C7D4A" stroke-width="1.4"/></svg><span data-i18n="fPosition">Position</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M2 4h12v9H2zM5 4V2.5h6V4" fill="none" stroke="#5F6B7E" stroke-width="1.4"/></svg><span data-i18n="fPosition">Position</span></div>
           <div class="field-value" data-i18n-html="fPositionV">RF Engineer, TP-Link Systems Inc. <span class="sub">(Shenzhen, since Jul. 2024)</span></div>
         </div>
         <div class="field">
-          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M8 1L1 5l7 4 7-4zM3 7.5V11c0 1.4 10 1.4 10 0V7.5" fill="none" stroke="#8C7D4A" stroke-width="1.4"/></svg><span data-i18n="fDegree">Degree</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M8 1L1 5l7 4 7-4zM3 7.5V11c0 1.4 10 1.4 10 0V7.5" fill="none" stroke="#5F6B7E" stroke-width="1.4"/></svg><span data-i18n="fDegree">Degree</span></div>
           <div class="field-value" data-i18n-html="fDegreeV">M.Eng., Electronic &amp; Information Engineering <span class="sub">— Tongji University, 2024</span></div>
         </div>
         <div class="field">
-          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#8C7D4A" stroke-width="1.4"/></svg><span data-i18n="fEmail">Email Address</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#5F6B7E" stroke-width="1.4"/></svg><span data-i18n="fEmail">Email Address</span></div>
           <div class="field-value"><a href="mailto:1584045485@qq.com">1584045485@qq.com</a><br><a href="mailto:2132987@tongji.edu.cn">2132987@tongji.edu.cn</a> <span class="sub" data-i18n="fEmailSub">(academic)</span></div>
         </div>
         <div class="field">
-          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M3 2h3l1.5 3.5L5.6 7a11 11 0 0 0 3.4 3.4l1.5-1.9L14 10v3c-6.6.3-11.3-4.4-11-11z" fill="#8C7D4A"/></svg><span data-i18n="fPhone">Telephone</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M3 2h3l1.5 3.5L5.6 7a11 11 0 0 0 3.4 3.4l1.5-1.9L14 10v3c-6.6.3-11.3-4.4-11-11z" fill="#5F6B7E"/></svg><span data-i18n="fPhone">Telephone</span></div>
           <div class="field-value"><a href="tel:+8613459289216">+86 134-5928-9216</a></div>
         </div>
         <div class="field">
-          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M8 1a5 5 0 0 1 5 5c0 3.5-5 9-5 9S3 9.5 3 6a5 5 0 0 1 5-5zm0 3.2A1.8 1.8 0 1 0 8 7.8 1.8 1.8 0 0 0 8 4.2z" fill="#8C7D4A"/></svg><span data-i18n="fOffice">Location</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M8 1a5 5 0 0 1 5 5c0 3.5-5 9-5 9S3 9.5 3 6a5 5 0 0 1 5-5zm0 3.2A1.8 1.8 0 1 0 8 7.8 1.8 1.8 0 0 0 8 4.2z" fill="#5F6B7E"/></svg><span data-i18n="fOffice">Location</span></div>
           <div class="field-value" data-i18n-html="fOfficeV">112 Taoyuan Rd., Nanshan District, Shenzhen <span class="sub">· 518052</span></div>
         </div>
         <div class="field">
-          <div class="field-label"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="2"/><path d="M8 2v3M8 11v3M2 8h3M11 8h3M4 4l2 2M10 10l2 2M12 4l-2 2M6 10l-2 2" stroke="#8C7D4A" stroke-width="1.3"/></svg><span data-i18n="fTig">Technical Interests</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="2"/><path d="M8 2v3M8 11v3M2 8h3M11 8h3M4 4l2 2M10 10l2 2M12 4l-2 2M6 10l-2 2" stroke="#5F6B7E" stroke-width="1.3"/></svg><span data-i18n="fTig">Technical Interests</span></div>
           <div class="chips" id="interestChips"></div>
         </div>
         <div class="field" style="border-bottom:none">
-          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M3 2h10v12H3zM5.5 5.5h5M5.5 8h5M5.5 10.5h3" fill="none" stroke="#8C7D4A" stroke-width="1.4"/></svg><span data-i18n="fBio">Biography</span></div>
+          <div class="field-label"><svg viewBox="0 0 16 16"><path d="M3 2h10v12H3zM5.5 5.5h5M5.5 8h5M5.5 10.5h3" fill="none" stroke="#5F6B7E" stroke-width="1.4"/></svg><span data-i18n="fBio">Biography</span></div>
           <div class="bio" style="margin-top:6px">
             <p data-i18n-html="bio1"></p>
             <p data-i18n-html="bio2"></p>
@@ -596,8 +598,8 @@ footer{
       <div>
         <h4 data-i18n="footContact">Contact</h4>
         <ul class="foot-contact">
-          <li><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#B3A369" stroke-width="1.4"/></svg><a href="mailto:1584045485@qq.com">1584045485@qq.com</a></li>
-          <li><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#B3A369" stroke-width="1.4"/></svg><a href="mailto:2132987@tongji.edu.cn">2132987@tongji.edu.cn</a></li>
+          <li><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#8C97A8" stroke-width="1.4"/></svg><a href="mailto:1584045485@qq.com">1584045485@qq.com</a></li>
+          <li><svg viewBox="0 0 16 16"><path d="M2 3h12v10H2zM2 4l6 5 6-5" fill="none" stroke="#8C97A8" stroke-width="1.4"/></svg><a href="mailto:2132987@tongji.edu.cn">2132987@tongji.edu.cn</a></li>
           <li><svg viewBox="0 0 16 16"><path d="M3 2h3l1.5 3.5L5.6 7a11 11 0 0 0 3.4 3.4l1.5-1.9L14 10v3c-6.6.3-11.3-4.4-11-11z"/></svg><a href="tel:+8613459289216">+86 134-5928-9216</a></li>
           <li><svg viewBox="0 0 16 16"><path d="M8 1a5 5 0 0 1 5 5c0 3.5-5 9-5 9S3 9.5 3 6a5 5 0 0 1 5-5zm0 3.2A1.8 1.8 0 1 0 8 7.8 1.8 1.8 0 0 0 8 4.2z"/></svg><span data-i18n="footAddr">112 Taoyuan Rd., Nanshan, Shenzhen 518052</span></li>
         </ul>
@@ -624,7 +626,7 @@ footer{
 </button>
 
 <div class="toast" id="toast" role="status">
-  <svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" stroke="#D9C589" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" stroke="#E1E7EF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
   <span id="toastMsg"></span>
 </div>
 
@@ -666,7 +668,7 @@ const I18N = {
   heroName:'Xu Yuanchu',heroAlt:'许元初',
   heroRole:'<b>RF Engineer</b> · TP-Link Systems Inc. &nbsp;|&nbsp; M.Eng., Tongji University',
   heroTag:'Designing multiband fractal antennas and the RF front-ends that carry the world\u2019s mobile connections.',
-  heroNote:'Background: live Mandelbrot set — the geometry at the heart of his antenna research',
+  heroNote:'Background: Mandelbrot set — the geometry at the heart of his antenna research',
   kickerAbout:'Profile',hAbout:'About',photoCap:'Xu Yuanchu · Shanghai',quickTitle:'At a Glance',
   quickLoc:'Nanshan District, Shenzhen, China',
   fPosition:'Position',fPositionV:'RF Engineer, TP-Link Systems Inc. <span class="sub">(Shenzhen, since Jul. 2024)</span>',
@@ -698,12 +700,12 @@ const I18N = {
   kickerRes:'What I Work On',hRes:'Research Interests',
   resIntro:'From fractal geometry to silicon layout to shipped hardware — research that travels the full path from equation to product.',
   res:[
-   {c:'#B3A369',t:'Fractal & Multiband Antennas',p:'Quasi-Mandelbrot patch, dipole and reflectarray geometries; iteration-degree control of resonant bands; fractal prediction of operating frequencies.',ico:'antenna'},
-   {c:'#123A63',t:'Computational Electromagnetics',p:'Accurate modeling of high-order fractal patch antennas; efficient numerical methods and automatized simulation flows for antenna design.',ico:'wave'},
-   {c:'#B3A369',t:'RF Circuit Design',p:'RF front-ends for LTE/5G NR mobile access devices; matching, tuning and co-existence on compact MTK-platform boards.',ico:'chip'},
-   {c:'#123A63',t:'Analog IC Design & Layout',p:'Full-custom layout of the X8834 temperature-control chip: sub-modules, top-level integration, ESD structures, pre/post simulation.',ico:'layout'},
-   {c:'#B3A369',t:'EM Devices & RFID Systems',p:'Miniaturized reflectarray units; RFID system design for airport baggage detection and sorting.',ico:'rfid'},
-   {c:'#123A63',t:'Smart 3D-Printing Materials',p:'Intelligent and reinforced filaments for fused deposition modeling; cored-wire printing methods — 4 granted patents.',ico:'print'}
+   {c:'#8C97A8',t:'Fractal & Multiband Antennas',p:'Quasi-Mandelbrot patch, dipole and reflectarray geometries; iteration-degree control of resonant bands; fractal prediction of operating frequencies.',ico:'antenna'},
+   {c:'#155091',t:'Computational Electromagnetics',p:'Accurate modeling of high-order fractal patch antennas; efficient numerical methods and automatized simulation flows for antenna design.',ico:'wave'},
+   {c:'#8C97A8',t:'RF Circuit Design',p:'RF front-ends for LTE/5G NR mobile access devices; matching, tuning and co-existence on compact MTK-platform boards.',ico:'chip'},
+   {c:'#155091',t:'Analog IC Design & Layout',p:'Full-custom layout of the X8834 temperature-control chip: sub-modules, top-level integration, ESD structures, pre/post simulation.',ico:'layout'},
+   {c:'#8C97A8',t:'EM Devices & RFID Systems',p:'Miniaturized reflectarray units; RFID system design for airport baggage detection and sorting.',ico:'rfid'},
+   {c:'#155091',t:'Smart 3D-Printing Materials',p:'Intelligent and reinforced filaments for fused deposition modeling; cored-wire printing methods — 4 granted patents.',ico:'print'}
   ],
   kickerPub:'Research Output',hPub:'Publications',
   pubIntro:'14 peer-reviewed international conference papers (2022–2024), 5 as first author. Click a title to open its DOI; use Cite to copy an IEEE-style reference.',
@@ -734,7 +736,7 @@ const I18N = {
   heroName:'许元初',heroAlt:'Xu Yuanchu',
   heroRole:'<b>射频工程师</b> · 深圳联洲国际技术有限公司（TP-Link）&nbsp;|&nbsp; 同济大学 硕士',
   heroTag:'研究多频段分形天线，设计承载移动连接的射频前端——从公式推导到量产整机。',
-  heroNote:'背景为实时渲染的 Mandelbrot 集——其天线研究的核心几何',
+  heroNote:'背景为 Mandelbrot 集——其天线研究的核心几何',
   kickerAbout:'个人档案',hAbout:'简介',photoCap:'许元初 · 摄于上海',quickTitle:'速览',
   quickLoc:'中国 广东省深圳市南山区',
   fPosition:'职位',fPositionV:'射频工程师，深圳联洲国际技术有限公司（TP-Link）<span class="sub">（深圳，2024 年 7 月至今）</span>',
@@ -766,12 +768,12 @@ const I18N = {
   kickerRes:'研究版图',hRes:'研究方向',
   resIntro:'从分形几何到芯片版图，再到量产硬件——让研究走完从公式到产品的全程。',
   res:[
-   {c:'#B3A369',t:'分形与多频段天线',p:'拟 Mandelbrot 贴片、偶极子与反射阵几何；以迭代阶数调控谐振频段；工作频率的分形预测方法。',ico:'antenna'},
-   {c:'#123A63',t:'计算电磁学',p:'高阶分形贴片天线的精确建模；天线设计的高效数值方法与自动化仿真流程。',ico:'wave'},
-   {c:'#B3A369',t:'射频电路设计',p:'LTE/5G NR 移动接入设备射频前端；紧凑 MTK 主板的匹配、调试与共存设计。',ico:'chip'},
-   {c:'#123A63',t:'模拟集成电路与版图',p:'温控芯片 X8834 全定制版图：子模块、顶层集成、ESD 结构与前后仿真验证。',ico:'layout'},
-   {c:'#B3A369',t:'电磁器件与 RFID 系统',p:'小型化反射阵单元；机场行李检测分拣 RFID 系统设计。',ico:'rfid'},
-   {c:'#123A63',t:'智能 3D 打印材料',p:'熔融沉积成型智能线材与增强线材、带芯线材打印方法——4 项授权专利。',ico:'print'}
+   {c:'#8C97A8',t:'分形与多频段天线',p:'拟 Mandelbrot 贴片、偶极子与反射阵几何；以迭代阶数调控谐振频段；工作频率的分形预测方法。',ico:'antenna'},
+   {c:'#155091',t:'计算电磁学',p:'高阶分形贴片天线的精确建模；天线设计的高效数值方法与自动化仿真流程。',ico:'wave'},
+   {c:'#8C97A8',t:'射频电路设计',p:'LTE/5G NR 移动接入设备射频前端；紧凑 MTK 主板的匹配、调试与共存设计。',ico:'chip'},
+   {c:'#155091',t:'模拟集成电路与版图',p:'温控芯片 X8834 全定制版图：子模块、顶层集成、ESD 结构与前后仿真验证。',ico:'layout'},
+   {c:'#8C97A8',t:'电磁器件与 RFID 系统',p:'小型化反射阵单元；机场行李检测分拣 RFID 系统设计。',ico:'rfid'},
+   {c:'#155091',t:'智能 3D 打印材料',p:'熔融沉积成型智能线材与增强线材、带芯线材打印方法——4 项授权专利。',ico:'print'}
   ],
   kickerPub:'科研成果',hPub:'学术论文',
   pubIntro:'国际会议论文 14 篇（2022–2024），其中第一作者 5 篇。点击标题可打开 DOI；「引用」可复制 IEEE 格式参考文献。',
@@ -911,7 +913,7 @@ function renderPubs(d){
   document.querySelectorAll('.cite-btn').forEach(b=>b.addEventListener('click',()=>copyCite(b.dataset.doi)));
 }
 function renderPats(d){
-  const stMap = {granted:['granted',d.stGranted,'#B3A369'],utility:['utility',d.stUtility,'#123A63'],pending:['pending',d.stPending,'#8C7D4A']};
+  const stMap = {granted:['granted',d.stGranted,'#8C97A8'],utility:['utility',d.stUtility,'#155091'],pending:['pending',d.stPending,'#5F6B7E']};
   $('#patGrid').innerHTML = PATENTS.map(p=>{
     const [cls,label,color] = stMap[p.st];
     const inv = p.inv.map(n=> n==='Y. Xu' ? `<span class="me">${n}</span>` : esc(n)).join(', ');
@@ -1008,133 +1010,25 @@ window.addEventListener('scroll',()=>{
 },{passive:true});
 window.addEventListener('resize',checkReveals);
 
-/* ================= MANDELBROT CANVAS ================= */
+/* ================= HERO VIDEO ================= */
 (function(){
-  const canvas = $('#fractal');
-  const ctx = canvas.getContext('2d');
-  const off = document.createElement('canvas');
-  const octx = off.getContext('2d');
-  let RW = 960, RH = 280, img = null;
+  const v = document.getElementById('fractal');
+  if(!v) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* palette LUT: navy -> gold -> warm white */
-  const stops = [
-    [0.00,  7, 26, 51],[0.30, 18, 58, 99],[0.55, 28, 78,128],
-    [0.75,140,125, 74],[0.90,179,163,105],[1.00,233,220,180]
-  ];
-  const LUT = new Uint8ClampedArray(512*3);
-  for(let i=0;i<512;i++){
-    const t = i/511;
-    let s = 0;
-    while(s < stops.length-2 && t > stops[s+1][0]) s++;
-    const [t0,r0,g0,b0] = stops[s], [t1,r1,g1,b1] = stops[s+1];
-    const f = Math.min(1,Math.max(0,(t-t0)/(t1-t0)));
-    LUT[i*3]   = r0+(r1-r0)*f;
-    LUT[i*3+1] = g0+(g1-g0)*f;
-    LUT[i*3+2] = b0+(b1-b0)*f;
+  let inView = true;
+  const tryPlay = ()=>{ if(!reduced && inView && !document.hidden){ const p=v.play(); if(p) p.catch(()=>{}); } };
+  if(reduced){
+    v.removeAttribute('autoplay'); v.pause();
+    v.addEventListener('loadedmetadata',()=>{ v.currentTime = v.duration*0.42; },{once:true});
+  } else {
+    new IntersectionObserver(en=>{
+      inView = en[0].isIntersecting;
+      if(inView) tryPlay(); else v.pause();
+    },{threshold:0}).observe(v);
+    document.addEventListener('visibilitychange',()=>{ document.hidden ? v.pause() : tryPlay(); });
+    v.addEventListener('canplay', tryPlay);
+    tryPlay();
   }
-
-  const CX = -0.7436438870371587, CY = 0.13182590420531197;
-  const CYCLE = 46; /* seconds per zoom loop */
-  let zoomT = 15, running = true, visible = true;
-  let frameScale = 0, frameIter = 0, row = 0, rowsPerChunk = 24;
-  let start = null;
-
-  function buildBuffers(){
-    const r = canvas.getBoundingClientRect();
-    const w = Math.max(2, r.width), hgt = Math.max(2, r.height);
-    RW = Math.round(Math.min(1600, Math.max(720, w * 0.9)));
-    RH = Math.max(2, Math.round(RW * hgt / w));
-    off.width = RW; off.height = RH;
-    img = octx.createImageData(RW, RH);
-  }
-
-  function startFrame(t){
-    const frac = (t % CYCLE) / CYCLE;
-    frameScale = 3.1 * Math.pow(10, -4.4 * frac);
-    frameIter = Math.min(560, Math.floor(110 + 105 * frac * 4.4));
-    row = 0;
-    rowsPerChunk = Math.max(6, Math.round(RH/12));
-    canvas.style.opacity = frac > .96 ? String(1-(frac-.96)/.04) : (frac < .03 ? String(frac/.03) : '1');
-  }
-
-  /* render a slice of rows; keeps each main-thread task under ~8ms */
-  function renderChunk(){
-    const t0 = performance.now();
-    const data = img.data, aspect = RW/RH;
-    const end = Math.min(RH, row + rowsPerChunk);
-    for(let py=row; py<end; py++){
-      const ci = CY + (py/RH - .5) * frameScale;
-      for(let px=0; px<RW; px++){
-        const cr = CX + (px/RW - .5) * frameScale * aspect;
-        let zr=0, zi=0, zr2=0, zi2=0, n=0;
-        while(n < frameIter && zr2+zi2 <= 16){
-          zi = 2*zr*zi + ci;
-          zr = zr2 - zi2 + cr;
-          zr2 = zr*zr; zi2 = zi*zi;
-          n++;
-        }
-        const o = (py*RW+px)*4;
-        if(n >= frameIter){
-          data[o]=5; data[o+1]=15; data[o+2]=31; data[o+3]=255;
-        } else {
-          const smooth = n + 1 - Math.log2(Math.log(Math.sqrt(zr2+zi2))/2 + 1e-12 + 1);
-          const idx = Math.max(0, Math.min(511, Math.floor(Math.pow((smooth % 64)/64, 0.55)*511)));
-          data[o]=LUT[idx*3]; data[o+1]=LUT[idx*3+1]; data[o+2]=LUT[idx*3+2]; data[o+3]=255;
-        }
-      }
-    }
-    row = end;
-    const dt = performance.now() - t0;
-    if(dt > 0.5) rowsPerChunk = Math.max(4, Math.min(RH, Math.round(rowsPerChunk * 7 / dt)));
-    octx.putImageData(img, 0, 0);
-    if(row >= RH){
-      ctx.imageSmoothingEnabled = true;
-      ctx.imageSmoothingQuality = 'high';
-      ctx.drawImage(off, 0, 0, canvas.width, canvas.height);
-      return true;
-    }
-    return false;
-  }
-
-  function renderFull(t){
-    startFrame(t);
-    while(!renderChunk()){}
-  }
-
-  function resize(){
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const r = canvas.getBoundingClientRect();
-    canvas.width = Math.max(2, Math.round(r.width * dpr));
-    canvas.height = Math.max(2, Math.round(r.height * dpr));
-    buildBuffers();
-    renderFull(reduced ? CYCLE*0.42 : zoomT);
-  }
-
-  function loop(ts){
-    if(!running) return;
-    if(start === null) start = ts - zoomT*1000;
-    if(visible){
-      if(renderChunk()){
-        zoomT = (ts - start)/1000;
-        startFrame(zoomT);
-      }
-    }
-    requestAnimationFrame(loop);
-  }
-
-  new IntersectionObserver(en=>{ visible = en[0].isIntersecting; },{threshold:0}).observe(canvas);
-  document.addEventListener('visibilitychange',()=>{
-    if(document.hidden){ running = false; }
-    else if(!running && !reduced){ running = true; start = null; requestAnimationFrame(loop); }
-  });
-  let rsTimer = null;
-  window.addEventListener('resize',()=>{ clearTimeout(rsTimer); rsTimer = setTimeout(resize, 150); });
-  new ResizeObserver(()=>resize()).observe(canvas.parentElement);
-  window.addEventListener('load', resize);
-
-  resize();
-  if(!reduced) requestAnimationFrame(loop);
 })();
 
 /* ================= INIT ================= */
